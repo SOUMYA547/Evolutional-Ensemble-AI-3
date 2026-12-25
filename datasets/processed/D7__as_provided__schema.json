@@ -1,0 +1,227 @@
+{
+  "dataset_id": "D7",
+  "name": "Child AQ-10 screening",
+  "view": "as_provided",
+  "n_rows": 292,
+  "n_columns": 81,
+  "n_units": 18,
+  "positive_rate": 0.4828767123287671,
+  "column_types": {
+    "A1_Score": "binary",
+    "A2_Score": "binary",
+    "A3_Score": "binary",
+    "A4_Score": "binary",
+    "A5_Score": "binary",
+    "A6_Score": "binary",
+    "A7_Score": "binary",
+    "A8_Score": "binary",
+    "A9_Score": "binary",
+    "A10_Score": "binary",
+    "age": "numeric",
+    "gender": "binary",
+    "jundice": "binary",
+    "austim": "binary",
+    "used_app_before": "binary",
+    "ethnicity_Black": "binary",
+    "ethnicity_Hispanic": "binary",
+    "ethnicity_Latino": "binary",
+    "ethnicity_Middle_Eastern": "binary",
+    "ethnicity_Others": "binary",
+    "ethnicity_Pasifika": "binary",
+    "ethnicity_South_Asian": "binary",
+    "ethnicity_Turkish": "binary",
+    "ethnicity_Unknown": "binary",
+    "ethnicity_White_European": "binary",
+    "contry_of_res_Argentina": "binary",
+    "contry_of_res_Armenia": "binary",
+    "contry_of_res_Australia": "binary",
+    "contry_of_res_Austria": "binary",
+    "contry_of_res_Bahrain": "binary",
+    "contry_of_res_Bangladesh": "binary",
+    "contry_of_res_Bhutan": "binary",
+    "contry_of_res_Brazil": "binary",
+    "contry_of_res_Bulgaria": "binary",
+    "contry_of_res_Canada": "binary",
+    "contry_of_res_China": "binary",
+    "contry_of_res_Costa_Rica": "binary",
+    "contry_of_res_Egypt": "binary",
+    "contry_of_res_Europe": "binary",
+    "contry_of_res_Georgia": "binary",
+    "contry_of_res_Germany": "binary",
+    "contry_of_res_Ghana": "binary",
+    "contry_of_res_India": "binary",
+    "contry_of_res_Iraq": "binary",
+    "contry_of_res_Ireland": "binary",
+    "contry_of_res_Isle_of_Man": "binary",
+    "contry_of_res_Italy": "binary",
+    "contry_of_res_Japan": "binary",
+    "contry_of_res_Jordan": "binary",
+    "contry_of_res_Kuwait": "binary",
+    "contry_of_res_Latvia": "binary",
+    "contry_of_res_Lebanon": "binary",
+    "contry_of_res_Libya": "binary",
+    "contry_of_res_Malaysia": "binary",
+    "contry_of_res_Malta": "binary",
+    "contry_of_res_Mexico": "binary",
+    "contry_of_res_Nepal": "binary",
+    "contry_of_res_Netherlands": "binary",
+    "contry_of_res_New_Zealand": "binary",
+    "contry_of_res_Nigeria": "binary",
+    "contry_of_res_Oman": "binary",
+    "contry_of_res_Pakistan": "binary",
+    "contry_of_res_Philippines": "binary",
+    "contry_of_res_Qatar": "binary",
+    "contry_of_res_Romania": "binary",
+    "contry_of_res_Russia": "binary",
+    "contry_of_res_Saudi_Arabia": "binary",
+    "contry_of_res_South_Africa": "binary",
+    "contry_of_res_South_Korea": "binary",
+    "contry_of_res_Sweden": "binary",
+    "contry_of_res_Syria": "binary",
+    "contry_of_res_Turkey": "binary",
+    "contry_of_res_U_S_Outlying_Islands": "binary",
+    "contry_of_res_United_Arab_Emirates": "binary",
+    "contry_of_res_United_Kingdom": "binary",
+    "contry_of_res_United_States": "binary",
+    "relation_Parent": "binary",
+    "relation_Relative": "binary",
+    "relation_Self": "binary",
+    "relation_Unknown": "binary",
+    "relation_self": "binary"
+  },
+  "selection_units": {
+    "A1_Score": [
+      "A1_Score"
+    ],
+    "A2_Score": [
+      "A2_Score"
+    ],
+    "A3_Score": [
+      "A3_Score"
+    ],
+    "A4_Score": [
+      "A4_Score"
+    ],
+    "A5_Score": [
+      "A5_Score"
+    ],
+    "A6_Score": [
+      "A6_Score"
+    ],
+    "A7_Score": [
+      "A7_Score"
+    ],
+    "A8_Score": [
+      "A8_Score"
+    ],
+    "A9_Score": [
+      "A9_Score"
+    ],
+    "A10_Score": [
+      "A10_Score"
+    ],
+    "age": [
+      "age"
+    ],
+    "gender": [
+      "gender"
+    ],
+    "jundice": [
+      "jundice"
+    ],
+    "austim": [
+      "austim"
+    ],
+    "used_app_before": [
+      "used_app_before"
+    ],
+    "ethnicity": [
+      "ethnicity_Black",
+      "ethnicity_Hispanic",
+      "ethnicity_Latino",
+      "ethnicity_Middle_Eastern",
+      "ethnicity_Others",
+      "ethnicity_Pasifika",
+      "ethnicity_South_Asian",
+      "ethnicity_Turkish",
+      "ethnicity_Unknown",
+      "ethnicity_White_European"
+    ],
+    "contry_of_res": [
+      "contry_of_res_Argentina",
+      "contry_of_res_Armenia",
+      "contry_of_res_Australia",
+      "contry_of_res_Austria",
+      "contry_of_res_Bahrain",
+      "contry_of_res_Bangladesh",
+      "contry_of_res_Bhutan",
+      "contry_of_res_Brazil",
+      "contry_of_res_Bulgaria",
+      "contry_of_res_Canada",
+      "contry_of_res_China",
+      "contry_of_res_Costa_Rica",
+      "contry_of_res_Egypt",
+      "contry_of_res_Europe",
+      "contry_of_res_Georgia",
+      "contry_of_res_Germany",
+      "contry_of_res_Ghana",
+      "contry_of_res_India",
+      "contry_of_res_Iraq",
+      "contry_of_res_Ireland",
+      "contry_of_res_Isle_of_Man",
+      "contry_of_res_Italy",
+      "contry_of_res_Japan",
+      "contry_of_res_Jordan",
+      "contry_of_res_Kuwait",
+      "contry_of_res_Latvia",
+      "contry_of_res_Lebanon",
+      "contry_of_res_Libya",
+      "contry_of_res_Malaysia",
+      "contry_of_res_Malta",
+      "contry_of_res_Mexico",
+      "contry_of_res_Nepal",
+      "contry_of_res_Netherlands",
+      "contry_of_res_New_Zealand",
+      "contry_of_res_Nigeria",
+      "contry_of_res_Oman",
+      "contry_of_res_Pakistan",
+      "contry_of_res_Philippines",
+      "contry_of_res_Qatar",
+      "contry_of_res_Romania",
+      "contry_of_res_Russia",
+      "contry_of_res_Saudi_Arabia",
+      "contry_of_res_South_Africa",
+      "contry_of_res_South_Korea",
+      "contry_of_res_Sweden",
+      "contry_of_res_Syria",
+      "contry_of_res_Turkey",
+      "contry_of_res_U_S_Outlying_Islands",
+      "contry_of_res_United_Arab_Emirates",
+      "contry_of_res_United_Kingdom",
+      "contry_of_res_United_States"
+    ],
+    "relation": [
+      "relation_Parent",
+      "relation_Relative",
+      "relation_Self",
+      "relation_Unknown",
+      "relation_self"
+    ]
+  },
+  "item_columns": [
+    "A1_Score",
+    "A2_Score",
+    "A3_Score",
+    "A4_Score",
+    "A5_Score",
+    "A6_Score",
+    "A7_Score",
+    "A8_Score",
+    "A9_Score",
+    "A10_Score"
+  ],
+  "score_like_columns": [],
+  "source_file": "Dataset_7_Stage0_No_Result_No_ScreeningScore.xlsx",
+  "sha256": "eed9446ef3f4a901eff147b12567bc8b5cabfd961d325ff903f0a6660a02cca3",
+  "note": "Cleaned only (ids/constants removed, implausible values -> NaN). Scaling/imputation/encoding/feature selection are fitted inside each CV training fold, never on this file as a whole."
+}

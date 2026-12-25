@@ -1,0 +1,97 @@
+# ---------------------------------------------------------------------------
+# EvoEnsemble-AI dataset registry  (research screening prototype - NOT clinical)
+# All six files are questionnaire-based "ASDTests-family" screening datasets.
+# Column names below refer to the ORIGINAL spreadsheet headers.
+# ---------------------------------------------------------------------------
+data_dir: datasets/raw
+target: ASD_traits
+positive_label: 1
+duplicate_policy: group          # group = identical feature rows are kept together in every CV split
+                                 # drop  = remove exact duplicates | keep = ignore (leaks, not recommended)
+item_pattern: '^A(\d+)(?:_|$)'   # questionnaire item columns: A1, A1_Score, A10_Autism_Spectrum_Quotient ...
+
+# Feature views. The label of these datasets is a threshold on the sum of the A1-A10 items,
+# so every experiment is run on BOTH views and reported separately.
+views:
+  as_provided:
+    description: "All supplied columns (id columns removed). Items A1-A10 kept -> label is reconstructable."
+    drop_items: false
+    drop_score_like: false
+  leakage_controlled:
+    description: "A1-A10 item scores and clinical rating-scale columns removed -> honest, weak-signal benchmark."
+    drop_items: true
+    drop_score_like: true
+
+datasets:
+  D1:
+    name: "Toddler Q-CHAT-10 screening"
+    file: Dataset_1_Stage0_No_Result_No_ScreeningScore.xlsx
+    instrument: "Q-CHAT-10"
+    population: "toddler (12-36 months)"
+    label_type: questionnaire_derived_screening
+    id_columns: [Case_No]
+    age_column: Age_Mons
+    sex_column: Sex
+    age_unit: months
+    score_like_columns: []
+    valid_ranges: {}
+  D2:
+    name: "Children/adolescents with SRS and CARS columns"
+    file: Dataset_2_Stage0_No_Result_No_ScreeningScore.xlsx
+    instrument: "AQ-10 style items + Social Responsiveness Scale + Childhood Autism Rating Scale"
+    population: "child/adolescent (1-18 years)"
+    label_type: screening_or_clinical_unconfirmed
+    id_columns: []
+    age_column: Age_Years
+    sex_column: Sex
+    age_unit: years
+    score_like_columns: ["Social_Responsiveness_Scale", "Childhood Autism Rating Scale"]
+    valid_ranges: {}
+  D3:
+    name: "Adult AQ-10 screening"
+    file: Dataset_3_Stage0_No_Result_No_ScreeningScore.xlsx
+    instrument: "AQ-10 Adult"
+    population: "adult"
+    label_type: questionnaire_derived_screening
+    id_columns: []
+    age_column: age
+    sex_column: gender
+    age_unit: years
+    score_like_columns: []
+    valid_ranges: {age: [0, 120]}        # one record has age 383 -> treated as missing (imputed inside the CV pipeline)
+  D4:
+    name: "Toddler screening, Saudi Arabia (regions)"
+    file: Dataset_4_Stage0_No_Result_No_ScreeningScore.xlsx
+    instrument: "Q-CHAT-10 style items"
+    population: "toddler (12-36 months)"
+    label_type: questionnaire_derived_screening
+    id_columns: []
+    age_column: Age
+    sex_column: Gender
+    age_unit: months
+    score_like_columns: []
+    valid_ranges: {}
+  D6:
+    name: "Adolescent AQ-10 screening"
+    file: Dataset_6_Stage0_No_Result_No_ScreeningScore.xlsx
+    instrument: "AQ-10 Adolescent"
+    population: "adolescent (12-16 years)"
+    label_type: questionnaire_derived_screening
+    id_columns: [id]
+    age_column: age
+    sex_column: gender
+    age_unit: years
+    score_like_columns: []
+    valid_ranges: {}
+  D7:
+    name: "Child AQ-10 screening"
+    file: Dataset_7_Stage0_No_Result_No_ScreeningScore.xlsx
+    instrument: "AQ-10 Child"
+    population: "child (4-11 years)"
+    label_type: questionnaire_derived_screening
+    id_columns: [id]
+    age_column: age
+    sex_column: gender
+    age_unit: years
+    score_like_columns: []
+    valid_ranges: {}

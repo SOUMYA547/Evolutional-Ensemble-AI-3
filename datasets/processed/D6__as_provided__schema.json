@@ -1,0 +1,189 @@
+{
+  "dataset_id": "D6",
+  "name": "Adolescent AQ-10 screening",
+  "view": "as_provided",
+  "n_rows": 104,
+  "n_columns": 61,
+  "n_units": 19,
+  "positive_rate": 0.6057692307692307,
+  "column_types": {
+    "A1_Score": "binary",
+    "A2_Score": "binary",
+    "A3_Score": "binary",
+    "A4_Score": "binary",
+    "A5_Score": "binary",
+    "A6_Score": "binary",
+    "A7_Score": "binary",
+    "A8_Score": "binary",
+    "A9_Score": "binary",
+    "A10_Score": "binary",
+    "age": "numeric",
+    "gender": "binary",
+    "jundice": "binary",
+    "austim": "binary",
+    "used_app_before": "binary",
+    "age_desc_12_16_years": "binary",
+    "ethnicity_Black": "binary",
+    "ethnicity_Hispanic": "binary",
+    "ethnicity_Latino": "binary",
+    "ethnicity_Middle_Eastern": "binary",
+    "ethnicity_Others": "binary",
+    "ethnicity_South_Asian": "binary",
+    "ethnicity_Unknown": "binary",
+    "ethnicity_White_European": "binary",
+    "contry_of_res_Albania": "binary",
+    "contry_of_res_AmericanSamoa": "binary",
+    "contry_of_res_Anguilla": "binary",
+    "contry_of_res_Argentina": "binary",
+    "contry_of_res_Australia": "binary",
+    "contry_of_res_Austria": "binary",
+    "contry_of_res_Azerbaijan": "binary",
+    "contry_of_res_Bahamas": "binary",
+    "contry_of_res_Bahrain": "binary",
+    "contry_of_res_Bangladesh": "binary",
+    "contry_of_res_Belgium": "binary",
+    "contry_of_res_Brazil": "binary",
+    "contry_of_res_Canada": "binary",
+    "contry_of_res_Comoros": "binary",
+    "contry_of_res_Croatia": "binary",
+    "contry_of_res_Egypt": "binary",
+    "contry_of_res_Finland": "binary",
+    "contry_of_res_France": "binary",
+    "contry_of_res_Greenland": "binary",
+    "contry_of_res_India": "binary",
+    "contry_of_res_Indonesia": "binary",
+    "contry_of_res_Ireland": "binary",
+    "contry_of_res_Jordan": "binary",
+    "contry_of_res_Netherlands": "binary",
+    "contry_of_res_New_Zealand": "binary",
+    "contry_of_res_Norway": "binary",
+    "contry_of_res_Portugal": "binary",
+    "contry_of_res_South_Africa": "binary",
+    "contry_of_res_United_Arab_Emirates": "binary",
+    "contry_of_res_United_Kingdom": "binary",
+    "contry_of_res_United_States": "binary",
+    "contry_of_res_Viet_Nam": "binary",
+    "relation_Others": "binary",
+    "relation_Parent": "binary",
+    "relation_Relative": "binary",
+    "relation_Self": "binary",
+    "relation_Unknown": "binary"
+  },
+  "selection_units": {
+    "A1_Score": [
+      "A1_Score"
+    ],
+    "A2_Score": [
+      "A2_Score"
+    ],
+    "A3_Score": [
+      "A3_Score"
+    ],
+    "A4_Score": [
+      "A4_Score"
+    ],
+    "A5_Score": [
+      "A5_Score"
+    ],
+    "A6_Score": [
+      "A6_Score"
+    ],
+    "A7_Score": [
+      "A7_Score"
+    ],
+    "A8_Score": [
+      "A8_Score"
+    ],
+    "A9_Score": [
+      "A9_Score"
+    ],
+    "A10_Score": [
+      "A10_Score"
+    ],
+    "age": [
+      "age"
+    ],
+    "gender": [
+      "gender"
+    ],
+    "jundice": [
+      "jundice"
+    ],
+    "austim": [
+      "austim"
+    ],
+    "used_app_before": [
+      "used_app_before"
+    ],
+    "age_desc_12_16_years": [
+      "age_desc_12_16_years"
+    ],
+    "ethnicity": [
+      "ethnicity_Black",
+      "ethnicity_Hispanic",
+      "ethnicity_Latino",
+      "ethnicity_Middle_Eastern",
+      "ethnicity_Others",
+      "ethnicity_South_Asian",
+      "ethnicity_Unknown",
+      "ethnicity_White_European"
+    ],
+    "contry_of_res": [
+      "contry_of_res_Albania",
+      "contry_of_res_AmericanSamoa",
+      "contry_of_res_Anguilla",
+      "contry_of_res_Argentina",
+      "contry_of_res_Australia",
+      "contry_of_res_Austria",
+      "contry_of_res_Azerbaijan",
+      "contry_of_res_Bahamas",
+      "contry_of_res_Bahrain",
+      "contry_of_res_Bangladesh",
+      "contry_of_res_Belgium",
+      "contry_of_res_Brazil",
+      "contry_of_res_Canada",
+      "contry_of_res_Comoros",
+      "contry_of_res_Croatia",
+      "contry_of_res_Egypt",
+      "contry_of_res_Finland",
+      "contry_of_res_France",
+      "contry_of_res_Greenland",
+      "contry_of_res_India",
+      "contry_of_res_Indonesia",
+      "contry_of_res_Ireland",
+      "contry_of_res_Jordan",
+      "contry_of_res_Netherlands",
+      "contry_of_res_New_Zealand",
+      "contry_of_res_Norway",
+      "contry_of_res_Portugal",
+      "contry_of_res_South_Africa",
+      "contry_of_res_United_Arab_Emirates",
+      "contry_of_res_United_Kingdom",
+      "contry_of_res_United_States",
+      "contry_of_res_Viet_Nam"
+    ],
+    "relation": [
+      "relation_Others",
+      "relation_Parent",
+      "relation_Relative",
+      "relation_Self",
+      "relation_Unknown"
+    ]
+  },
+  "item_columns": [
+    "A1_Score",
+    "A2_Score",
+    "A3_Score",
+    "A4_Score",
+    "A5_Score",
+    "A6_Score",
+    "A7_Score",
+    "A8_Score",
+    "A9_Score",
+    "A10_Score"
+  ],
+  "score_like_columns": [],
+  "source_file": "Dataset_6_Stage0_No_Result_No_ScreeningScore.xlsx",
+  "sha256": "2b5f73c545687e300f79984b277b06cd27ae544480a84cbcb2ce5ccfb894e2b8",
+  "note": "Cleaned only (ids/constants removed, implausible values -> NaN). Scaling/imputation/encoding/feature selection are fitted inside each CV training fold, never on this file as a whole."
+}

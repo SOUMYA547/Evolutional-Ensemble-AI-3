@@ -1,0 +1,33 @@
+{
+  "dataset_id": "D4",
+  "view": "leakage_controlled",
+  "method": "mi",
+  "selected_units": [
+    "Region",
+    "Age",
+    "Family_member_with_ASD_history",
+    "Who_is_completing_the_test"
+  ],
+  "selected_columns": [
+    "Family_member_with_ASD_history",
+    "Who_is_completing_the_test",
+    "Age",
+    "Region_Al_Jawf_Province",
+    "Region_Aseer_Province",
+    "Region_Eastern_Province",
+    "Region_Ha_il_Province",
+    "Region_Jizan_Province",
+    "Region_Madinah_Province",
+    "Region_Makkah_Province",
+    "Region_Najran_Province",
+    "Region_Northern_Borders_Province",
+    "Region_Qassim_Province",
+    "Region_Riyadh_Province",
+    "Region_Tabuk_Province"
+  ],
+  "n_units_original": 5,
+  "n_units_selected": 4,
+  "n_columns_original": 16,
+  "n_columns_selected": 15,
+  "note": "Selection used ALL labels - for documentation/inspection only. Do NOT evaluate models on this file."
+}

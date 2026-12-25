@@ -1,0 +1,27 @@
+{
+  "dataset_id": "D1",
+  "view": "leakage_controlled",
+  "method": "mi",
+  "selected_units": [
+    "Ethnicity",
+    "Sex"
+  ],
+  "selected_columns": [
+    "Sex",
+    "Ethnicity_Latino",
+    "Ethnicity_Native_Indian",
+    "Ethnicity_Others",
+    "Ethnicity_Pacifica",
+    "Ethnicity_White_European",
+    "Ethnicity_asian",
+    "Ethnicity_black",
+    "Ethnicity_middle_eastern",
+    "Ethnicity_mixed",
+    "Ethnicity_south_asian"
+  ],
+  "n_units_original": 6,
+  "n_units_selected": 2,
+  "n_columns_original": 18,
+  "n_columns_selected": 11,
+  "note": "Selection used ALL labels - for documentation/inspection only. Do NOT evaluate models on this file."
+}

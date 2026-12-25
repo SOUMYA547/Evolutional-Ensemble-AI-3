@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+# generated artefacts (keep folders, ignore content) -- remove these lines if you want to commit results
+results/**/*.csv
+results/**/*.gz
+results/**/*.png
+results/**/*.json
+results/logs/*.log
+datasets/processed/*.csv
+datasets/reduced/*.csv
+reports/*.md

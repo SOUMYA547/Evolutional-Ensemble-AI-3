@@ -1,0 +1,16 @@
+{
+  "dataset_id": "D1",
+  "view": "leakage_controlled",
+  "method": "ga",
+  "selected_units": [
+    "Family_mem_with_ASD"
+  ],
+  "selected_columns": [
+    "Family_mem_with_ASD"
+  ],
+  "n_units_original": 6,
+  "n_units_selected": 1,
+  "n_columns_original": 18,
+  "n_columns_selected": 1,
+  "note": "Selection used ALL labels - for documentation/inspection only. Do NOT evaluate models on this file."
+}

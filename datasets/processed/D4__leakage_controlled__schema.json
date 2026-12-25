@@ -1,0 +1,60 @@
+{
+  "dataset_id": "D4",
+  "name": "Toddler screening, Saudi Arabia (regions)",
+  "view": "leakage_controlled",
+  "n_rows": 481,
+  "n_columns": 16,
+  "n_units": 5,
+  "positive_rate": 0.683991683991684,
+  "column_types": {
+    "Family_member_with_ASD_history": "binary",
+    "Who_is_completing_the_test": "binary",
+    "Age": "numeric",
+    "Gender": "binary",
+    "Region_Al_Jawf_Province": "binary",
+    "Region_Aseer_Province": "binary",
+    "Region_Eastern_Province": "binary",
+    "Region_Ha_il_Province": "binary",
+    "Region_Jizan_Province": "binary",
+    "Region_Madinah_Province": "binary",
+    "Region_Makkah_Province": "binary",
+    "Region_Najran_Province": "binary",
+    "Region_Northern_Borders_Province": "binary",
+    "Region_Qassim_Province": "binary",
+    "Region_Riyadh_Province": "binary",
+    "Region_Tabuk_Province": "binary"
+  },
+  "selection_units": {
+    "Family_member_with_ASD_history": [
+      "Family_member_with_ASD_history"
+    ],
+    "Who_is_completing_the_test": [
+      "Who_is_completing_the_test"
+    ],
+    "Age": [
+      "Age"
+    ],
+    "Gender": [
+      "Gender"
+    ],
+    "Region": [
+      "Region_Al_Jawf_Province",
+      "Region_Aseer_Province",
+      "Region_Eastern_Province",
+      "Region_Ha_il_Province",
+      "Region_Jizan_Province",
+      "Region_Madinah_Province",
+      "Region_Makkah_Province",
+      "Region_Najran_Province",
+      "Region_Northern_Borders_Province",
+      "Region_Qassim_Province",
+      "Region_Riyadh_Province",
+      "Region_Tabuk_Province"
+    ]
+  },
+  "item_columns": [],
+  "score_like_columns": [],
+  "source_file": "Dataset_4_Stage0_No_Result_No_ScreeningScore.xlsx",
+  "sha256": "55027935605ead3cccbee4274e6a272ff223cd11580b809864bd434fa11078de",
+  "note": "Cleaned only (ids/constants removed, implausible values -> NaN). Scaling/imputation/encoding/feature selection are fitted inside each CV training fold, never on this file as a whole."
+}

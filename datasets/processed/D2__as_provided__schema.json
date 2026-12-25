@@ -1,0 +1,168 @@
+{
+  "dataset_id": "D2",
+  "name": "Children/adolescents with SRS and CARS columns",
+  "view": "as_provided",
+  "n_rows": 1329,
+  "n_columns": 43,
+  "n_units": 25,
+  "positive_rate": 0.63581640331076,
+  "column_types": {
+    "A1": "binary",
+    "A2": "binary",
+    "A3": "binary",
+    "A4": "binary",
+    "A5": "binary",
+    "A6": "binary",
+    "A7": "binary",
+    "A8": "binary",
+    "A9": "binary",
+    "A10_Autism_Spectrum_Quotient": "binary",
+    "Social_Responsiveness_Scale": "numeric",
+    "Age_Years": "numeric",
+    "Speech_Delay_Language_Disorder": "binary",
+    "Learning_disorder": "binary",
+    "Genetic_Disorders": "binary",
+    "Depression": "binary",
+    "Global_developmental_delay_intellectual_disability": "binary",
+    "Social_Behavioural_Issues": "binary",
+    "Childhood_Autism_Rating_Scale": "numeric",
+    "Anxiety_disorder": "binary",
+    "Sex": "binary",
+    "Jaundice": "binary",
+    "Family_mem_with_ASD": "binary",
+    "Ethnicity_Black": "binary",
+    "Ethnicity_Hispanic": "binary",
+    "Ethnicity_Latino": "binary",
+    "Ethnicity_Middle_Eastern": "binary",
+    "Ethnicity_Mixed": "binary",
+    "Ethnicity_Native_Indian": "binary",
+    "Ethnicity_Others": "binary",
+    "Ethnicity_PaciFica": "binary",
+    "Ethnicity_South_Asian": "binary",
+    "Ethnicity_White_European": "binary",
+    "Ethnicity_asian": "binary",
+    "Ethnicity_black": "binary",
+    "Ethnicity_middle_eastern": "binary",
+    "Ethnicity_mixed": "binary",
+    "Ethnicity_south_asian": "binary",
+    "Who_completed_the_test_Family_member": "binary",
+    "Who_completed_the_test_Health_Care_Professional": "binary",
+    "Who_completed_the_test_Others": "binary",
+    "Who_completed_the_test_School_and_NGO": "binary",
+    "Who_completed_the_test_Self": "binary"
+  },
+  "selection_units": {
+    "A1": [
+      "A1"
+    ],
+    "A2": [
+      "A2"
+    ],
+    "A3": [
+      "A3"
+    ],
+    "A4": [
+      "A4"
+    ],
+    "A5": [
+      "A5"
+    ],
+    "A6": [
+      "A6"
+    ],
+    "A7": [
+      "A7"
+    ],
+    "A8": [
+      "A8"
+    ],
+    "A9": [
+      "A9"
+    ],
+    "A10_Autism_Spectrum_Quotient": [
+      "A10_Autism_Spectrum_Quotient"
+    ],
+    "Social_Responsiveness_Scale": [
+      "Social_Responsiveness_Scale"
+    ],
+    "Age_Years": [
+      "Age_Years"
+    ],
+    "Speech_Delay_Language_Disorder": [
+      "Speech_Delay_Language_Disorder"
+    ],
+    "Learning_disorder": [
+      "Learning_disorder"
+    ],
+    "Genetic_Disorders": [
+      "Genetic_Disorders"
+    ],
+    "Depression": [
+      "Depression"
+    ],
+    "Global_developmental_delay_intellectual_disability": [
+      "Global_developmental_delay_intellectual_disability"
+    ],
+    "Social_Behavioural_Issues": [
+      "Social_Behavioural_Issues"
+    ],
+    "Childhood_Autism_Rating_Scale": [
+      "Childhood_Autism_Rating_Scale"
+    ],
+    "Anxiety_disorder": [
+      "Anxiety_disorder"
+    ],
+    "Sex": [
+      "Sex"
+    ],
+    "Jaundice": [
+      "Jaundice"
+    ],
+    "Family_mem_with_ASD": [
+      "Family_mem_with_ASD"
+    ],
+    "Ethnicity": [
+      "Ethnicity_Black",
+      "Ethnicity_Hispanic",
+      "Ethnicity_Latino",
+      "Ethnicity_Middle_Eastern",
+      "Ethnicity_Mixed",
+      "Ethnicity_Native_Indian",
+      "Ethnicity_Others",
+      "Ethnicity_PaciFica",
+      "Ethnicity_South_Asian",
+      "Ethnicity_White_European",
+      "Ethnicity_asian",
+      "Ethnicity_black",
+      "Ethnicity_middle_eastern",
+      "Ethnicity_mixed",
+      "Ethnicity_south_asian"
+    ],
+    "Who_completed_the_test": [
+      "Who_completed_the_test_Family_member",
+      "Who_completed_the_test_Health_Care_Professional",
+      "Who_completed_the_test_Others",
+      "Who_completed_the_test_School_and_NGO",
+      "Who_completed_the_test_Self"
+    ]
+  },
+  "item_columns": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "A7",
+    "A8",
+    "A9",
+    "A10_Autism_Spectrum_Quotient"
+  ],
+  "score_like_columns": [
+    "Social_Responsiveness_Scale",
+    "Childhood_Autism_Rating_Scale"
+  ],
+  "source_file": "Dataset_2_Stage0_No_Result_No_ScreeningScore.xlsx",
+  "sha256": "c253e0f23f995347ae76ade2e227ff4f496bf25c0657eb84b139ce982ec37045",
+  "note": "Cleaned only (ids/constants removed, implausible values -> NaN). Scaling/imputation/encoding/feature selection are fitted inside each CV training fold, never on this file as a whole."
+}

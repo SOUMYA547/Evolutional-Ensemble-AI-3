@@ -1,0 +1,24 @@
+{
+  "dataset_id": "D7",
+  "view": "leakage_controlled",
+  "method": "ga",
+  "selected_units": [
+    "gender",
+    "austim",
+    "relation"
+  ],
+  "selected_columns": [
+    "gender",
+    "austim",
+    "relation_Parent",
+    "relation_Relative",
+    "relation_Self",
+    "relation_Unknown",
+    "relation_self"
+  ],
+  "n_units_original": 8,
+  "n_units_selected": 3,
+  "n_columns_original": 71,
+  "n_columns_selected": 7,
+  "note": "Selection used ALL labels - for documentation/inspection only. Do NOT evaluate models on this file."
+}

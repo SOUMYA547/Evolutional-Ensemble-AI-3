@@ -1,0 +1,3 @@
+# Optional extras (not needed for the core pipeline)
+streamlit>=1.30     # experiment dashboard  (dashboard/app.py)
+shap>=0.44          # optional SHAP interpretability (src/evaluation/interpretability.py)

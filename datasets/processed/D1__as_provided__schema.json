@@ -1,0 +1,117 @@
+{
+  "dataset_id": "D1",
+  "name": "Toddler Q-CHAT-10 screening",
+  "view": "as_provided",
+  "n_rows": 1054,
+  "n_columns": 28,
+  "n_units": 16,
+  "positive_rate": 0.6907020872865275,
+  "column_types": {
+    "A1": "binary",
+    "A2": "binary",
+    "A3": "binary",
+    "A4": "binary",
+    "A5": "binary",
+    "A6": "binary",
+    "A7": "binary",
+    "A8": "binary",
+    "A9": "binary",
+    "A10": "binary",
+    "Age_Mons": "numeric",
+    "Sex": "binary",
+    "Jaundice": "binary",
+    "Family_mem_with_ASD": "binary",
+    "Ethnicity_Latino": "binary",
+    "Ethnicity_Native_Indian": "binary",
+    "Ethnicity_Others": "binary",
+    "Ethnicity_Pacifica": "binary",
+    "Ethnicity_White_European": "binary",
+    "Ethnicity_asian": "binary",
+    "Ethnicity_black": "binary",
+    "Ethnicity_middle_eastern": "binary",
+    "Ethnicity_mixed": "binary",
+    "Ethnicity_south_asian": "binary",
+    "Who_completed_the_test_Health_care_professional": "binary",
+    "Who_completed_the_test_Others": "binary",
+    "Who_completed_the_test_Self": "binary",
+    "Who_completed_the_test_family_member": "binary"
+  },
+  "selection_units": {
+    "A1": [
+      "A1"
+    ],
+    "A2": [
+      "A2"
+    ],
+    "A3": [
+      "A3"
+    ],
+    "A4": [
+      "A4"
+    ],
+    "A5": [
+      "A5"
+    ],
+    "A6": [
+      "A6"
+    ],
+    "A7": [
+      "A7"
+    ],
+    "A8": [
+      "A8"
+    ],
+    "A9": [
+      "A9"
+    ],
+    "A10": [
+      "A10"
+    ],
+    "Age_Mons": [
+      "Age_Mons"
+    ],
+    "Sex": [
+      "Sex"
+    ],
+    "Jaundice": [
+      "Jaundice"
+    ],
+    "Family_mem_with_ASD": [
+      "Family_mem_with_ASD"
+    ],
+    "Ethnicity": [
+      "Ethnicity_Latino",
+      "Ethnicity_Native_Indian",
+      "Ethnicity_Others",
+      "Ethnicity_Pacifica",
+      "Ethnicity_White_European",
+      "Ethnicity_asian",
+      "Ethnicity_black",
+      "Ethnicity_middle_eastern",
+      "Ethnicity_mixed",
+      "Ethnicity_south_asian"
+    ],
+    "Who_completed_the_test": [
+      "Who_completed_the_test_Health_care_professional",
+      "Who_completed_the_test_Others",
+      "Who_completed_the_test_Self",
+      "Who_completed_the_test_family_member"
+    ]
+  },
+  "item_columns": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "A7",
+    "A8",
+    "A9",
+    "A10"
+  ],
+  "score_like_columns": [],
+  "source_file": "Dataset_1_Stage0_No_Result_No_ScreeningScore.xlsx",
+  "sha256": "4b34fb8efb62dee727d160e4908c87e8bbb02cdc90c7f0d596b221d5d190eaf9",
+  "note": "Cleaned only (ids/constants removed, implausible values -> NaN). Scaling/imputation/encoding/feature selection are fitted inside each CV training fold, never on this file as a whole."
+}
